@@ -1,3 +1,2 @@
 # Tweet_Sentiments_LSTM
-This project is to develop a sentiment classification model capable of predicting whether a tweet expresses a positive or negative sentiment. The Twitter Sentiment dataset provides a suitable benchmark for evaluating recurrent neural networks because it contains short, real-world text with informal language commonly found on social media.
-lstm
+The Twitter Sentiment dataset from the Natural Language Toolkit (NLTK) library was used. The dataset is publicly available and can be accessed through the twitter_samples corpus. It consists of 10,000 English tweets, equally divided into 5,000 positive and 5,000 negative tweets, making it a balanced binary classification dataset. Long Short term memory has been used in this project to identify the binary sentiment classification, meaning it predicts whether a tweet expresses a positive or negative opinion.
